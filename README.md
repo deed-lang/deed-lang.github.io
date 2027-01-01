@@ -2,7 +2,7 @@
 
 The Deed website and playground, served at <https://deed-lang.github.io>.
 
-The language itself lives in [deed-lang/deed](https://github.com/deed-lang/deed).
+The language itself lives in [deed-lang/deed](https://github.com/deed-lang/deed), and the organization profile and default community health files live in [deed-lang/.github](https://github.com/deed-lang/.github).
 
 ## Where the boundary is
 
